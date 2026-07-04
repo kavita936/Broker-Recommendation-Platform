@@ -1,0 +1,301 @@
+Rule_ID,Income_Category,Risk_Appetite,Goal,Preferred_Focus,Recommended_Broker
+R001,High,Medium,Capital Growth,Trading,Zerodha
+R002,Low,Medium,Retirement,Trading,Groww
+R003,High,Low,Capital Growth,Low Cost,Angel One
+R004,Medium,Medium,Passive Income,Low Cost,Upstox
+R005,High,High,Wealth Creation,Trading,ICICI Direct
+R006,Low,Medium,Passive Income,Low Cost,HDFC Sky
+R007,High,High,Passive Income,Research,Motilal Oswal
+R008,High,Low,Passive Income,Research,5paisa
+R009,Medium,Low,Capital Growth,Low Cost,Kotak Securities
+R010,High,High,Passive Income,Low Cost,Sharekhan
+R011,Low,Low,Wealth Creation,Research,Axis Direct
+R012,High,Low,Retirement,Low Cost,SBI Securities
+R013,Low,High,Capital Growth,Beginner Friendly,Dhan
+R014,Low,Low,Wealth Creation,Research,Fyers
+R015,Low,Low,Retirement,Trading,Alice Blue
+R016,Low,Low,Wealth Creation,Low Cost,Paytm Money
+R017,Medium,Low,Passive Income,Low Cost,Nuvama Wealth
+R018,Low,Low,Capital Growth,Beginner Friendly,Geojit Financial
+R019,High,High,Retirement,Beginner Friendly,Religare Broking
+R020,High,Low,Capital Growth,Trading,Ventura Securities
+R021,High,High,Retirement,Research,SMC Global
+R022,High,Medium,Retirement,Trading,Choice Broking
+R023,Low,High,Passive Income,Research,TradeSmart
+R024,Medium,Low,Passive Income,Beginner Friendly,m.Stock
+R025,Medium,Low,Wealth Creation,Beginner Friendly,Finvasia
+R026,Medium,Medium,Passive Income,Trading,Samco Securities
+R027,Low,Medium,Passive Income,Trading,Master Trust
+R028,High,Low,Wealth Creation,Trading,Arihant Capital
+R029,High,Medium,Passive Income,Beginner Friendly,Aditya Birla Money
+R030,High,Low,Retirement,Research,Marwadi Shares
+R031,High,Low,Wealth Creation,Trading,Prabhudas Lilladher
+R032,Medium,High,Passive Income,Beginner Friendly,Edelweiss Broking
+R033,Low,Low,Retirement,Research,Emkay Global
+R034,Medium,Medium,Retirement,Trading,JM Financial
+R035,High,Low,Capital Growth,Research,PhillipCapital
+R036,Medium,Low,Passive Income,Low Cost,Globe Capital
+R037,Medium,High,Capital Growth,Trading,Hem Securities
+R038,Medium,Medium,Capital Growth,Beginner Friendly,Jainam Broking
+R039,Medium,High,Passive Income,Research,LKP Securities
+R040,High,Low,Wealth Creation,Research,Tradebulls
+R041,High,High,Retirement,Low Cost,Way2Wealth
+R042,High,High,Retirement,Trading,Sushil Finance
+R043,High,Medium,Wealth Creation,Low Cost,Bonanza Portfolio
+R044,Low,Medium,Wealth Creation,Beginner Friendly,Trustline
+R045,Low,Medium,Wealth Creation,Trading,Profitmart
+R046,Medium,Medium,Wealth Creation,Trading,SAS Online
+R047,Medium,High,Retirement,Trading,Wisdom Capital
+R048,High,Low,Passive Income,Low Cost,Tradejini
+R049,Low,High,Capital Growth,Beginner Friendly,ProStocks
+R050,Low,High,Retirement,Low Cost,RKSV Securities
+R051,Medium,Medium,Wealth Creation,Research,Astha Trade
+R052,High,High,Capital Growth,Beginner Friendly,Zebu
+R053,Low,Medium,Retirement,Beginner Friendly,Firstock
+R054,Low,Low,Wealth Creation,Low Cost,Centrum Broking
+R055,Medium,Low,Passive Income,Low Cost,KIFS Trade
+R056,High,High,Retirement,Trading,Networth Stock
+R057,Low,Low,Capital Growth,Trading,Oracle Broking
+R058,Low,Medium,Retirement,Low Cost,RMoney
+R059,Low,Medium,Retirement,Beginner Friendly,Unicon Securities
+R060,Low,Medium,Capital Growth,Beginner Friendly,VNS Finance
+R061,High,Low,Retirement,Research,BP Equities
+R062,Low,Low,Passive Income,Beginner Friendly,Dynamic Equities
+R063,Medium,High,Capital Growth,Beginner Friendly,Inventure Growth
+R064,Medium,High,Passive Income,Research,Achiievers Finance
+R065,High,Medium,Capital Growth,Research,Almondz Global
+R066,High,Low,Retirement,Trading,Indiabulls Ventures
+R067,Medium,High,Passive Income,Beginner Friendly,Canara Robeco Securities
+R068,Medium,Low,Wealth Creation,Trading,IL&FS Securities
+R069,Low,Medium,Passive Income,Low Cost,Mehta Equities
+R070,Low,Low,Capital Growth,Low Cost,Anand Rathi
+R071,Low,High,Capital Growth,Beginner Friendly,Antique Stock Broking
+R072,High,Medium,Wealth Creation,Low Cost,AUM Capital
+R073,Low,Low,Wealth Creation,Research,Bajaj Broking
+R074,High,Medium,Capital Growth,Beginner Friendly,CapitalVia
+R075,High,Low,Passive Income,Beginner Friendly,Client Associates
+R076,Medium,High,Wealth Creation,Research,Elite Wealth
+R077,High,High,Retirement,Trading,Fairwealth
+R078,Low,Low,Passive Income,Low Cost,GCL Securities
+R079,Medium,Low,Passive Income,Beginner Friendly,Hensex Securities
+R080,Low,Low,Capital Growth,Low Cost,IIFL Securities
+R081,Medium,Medium,Wealth Creation,Low Cost,InCred Money
+R082,High,Low,Retirement,Beginner Friendly,India Infoline
+R083,Low,High,Capital Growth,Research,JRG Securities
+R084,Low,Medium,Passive Income,Beginner Friendly,Karvy Online
+R085,High,Medium,Retirement,Trading,Keynote Capitals
+R086,High,Medium,Retirement,Beginner Friendly,Khambatta Securities
+R087,Low,Low,Retirement,Trading,Mangal Keshav
+R088,Low,High,Capital Growth,Research,Mirae Asset Securities
+R089,Medium,High,Capital Growth,Research,Monarch Networth
+R090,High,High,Retirement,Low Cost,Mosl Wealth
+R091,Low,High,Passive Income,Low Cost,Nirmal Bang
+R092,High,High,Capital Growth,Low Cost,OJAS Capital
+R093,High,Low,Retirement,Research,Paterson Securities
+R094,Low,High,Capital Growth,Beginner Friendly,PNB Gilts Broking
+R095,Low,Medium,Capital Growth,Beginner Friendly,RR Equity
+R096,Medium,High,Retirement,Low Cost,SKI Capital
+R097,High,Low,Retirement,Beginner Friendly,SMC Comtrade
+R098,Medium,High,Passive Income,Beginner Friendly,Spark Capital
+R099,High,Low,Wealth Creation,Trading,SSJ Finance
+R100,Medium,Medium,Capital Growth,Research,Systematix Shares
+R101,Medium,Low,Passive Income,Research,Zerodha
+R102,Medium,High,Wealth Creation,Trading,Groww
+R103,High,Medium,Passive Income,Beginner Friendly,Angel One
+R104,Medium,Low,Retirement,Low Cost,Upstox
+R105,Medium,Low,Retirement,Low Cost,ICICI Direct
+R106,Low,Low,Wealth Creation,Research,HDFC Sky
+R107,High,Low,Retirement,Trading,Motilal Oswal
+R108,Low,Medium,Passive Income,Beginner Friendly,5paisa
+R109,Low,Low,Passive Income,Research,Kotak Securities
+R110,High,High,Capital Growth,Trading,Sharekhan
+R111,Medium,High,Wealth Creation,Trading,Axis Direct
+R112,Medium,Medium,Capital Growth,Trading,SBI Securities
+R113,Medium,Medium,Retirement,Low Cost,Dhan
+R114,Low,Low,Capital Growth,Trading,Fyers
+R115,Low,High,Retirement,Low Cost,Alice Blue
+R116,Low,Low,Retirement,Research,Paytm Money
+R117,Medium,Low,Capital Growth,Research,Nuvama Wealth
+R118,Low,Low,Wealth Creation,Low Cost,Geojit Financial
+R119,Low,High,Wealth Creation,Research,Religare Broking
+R120,Medium,Low,Retirement,Research,Ventura Securities
+R121,Low,High,Passive Income,Trading,SMC Global
+R122,High,Low,Passive Income,Low Cost,Choice Broking
+R123,Medium,Low,Retirement,Research,TradeSmart
+R124,Low,High,Retirement,Beginner Friendly,m.Stock
+R125,Medium,Low,Passive Income,Trading,Finvasia
+R126,Medium,Low,Passive Income,Research,Samco Securities
+R127,Low,High,Passive Income,Low Cost,Master Trust
+R128,Medium,Medium,Capital Growth,Research,Arihant Capital
+R129,Medium,Medium,Passive Income,Beginner Friendly,Aditya Birla Money
+R130,High,High,Retirement,Research,Marwadi Shares
+R131,Low,Medium,Wealth Creation,Low Cost,Prabhudas Lilladher
+R132,Medium,Low,Wealth Creation,Beginner Friendly,Edelweiss Broking
+R133,High,High,Wealth Creation,Beginner Friendly,Emkay Global
+R134,High,Medium,Wealth Creation,Trading,JM Financial
+R135,Low,High,Passive Income,Beginner Friendly,PhillipCapital
+R136,Low,High,Capital Growth,Trading,Globe Capital
+R137,Low,Medium,Passive Income,Research,Hem Securities
+R138,Low,Low,Passive Income,Trading,Jainam Broking
+R139,Low,Low,Capital Growth,Beginner Friendly,LKP Securities
+R140,Low,Medium,Retirement,Trading,Tradebulls
+R141,Low,Low,Passive Income,Trading,Way2Wealth
+R142,Low,Medium,Retirement,Trading,Sushil Finance
+R143,Low,Low,Passive Income,Low Cost,Bonanza Portfolio
+R144,High,High,Capital Growth,Research,Trustline
+R145,Medium,Medium,Capital Growth,Beginner Friendly,Profitmart
+R146,Low,Medium,Retirement,Low Cost,SAS Online
+R147,High,High,Retirement,Beginner Friendly,Wisdom Capital
+R148,Medium,Medium,Retirement,Low Cost,Tradejini
+R149,Medium,Medium,Capital Growth,Low Cost,ProStocks
+R150,Low,Medium,Retirement,Low Cost,RKSV Securities
+R151,Medium,Low,Passive Income,Research,Astha Trade
+R152,Low,Low,Wealth Creation,Low Cost,Zebu
+R153,High,High,Passive Income,Research,Firstock
+R154,Low,High,Capital Growth,Trading,Centrum Broking
+R155,Low,Low,Capital Growth,Beginner Friendly,KIFS Trade
+R156,High,Low,Retirement,Trading,Networth Stock
+R157,High,High,Passive Income,Beginner Friendly,Oracle Broking
+R158,Low,Low,Wealth Creation,Research,RMoney
+R159,Medium,Low,Retirement,Research,Unicon Securities
+R160,Low,Medium,Wealth Creation,Beginner Friendly,VNS Finance
+R161,High,Low,Passive Income,Research,BP Equities
+R162,Medium,High,Capital Growth,Research,Dynamic Equities
+R163,Low,Medium,Retirement,Trading,Inventure Growth
+R164,High,High,Retirement,Beginner Friendly,Achiievers Finance
+R165,High,High,Retirement,Beginner Friendly,Almondz Global
+R166,High,Low,Capital Growth,Research,Indiabulls Ventures
+R167,High,High,Retirement,Low Cost,Canara Robeco Securities
+R168,High,High,Retirement,Beginner Friendly,IL&FS Securities
+R169,High,Low,Wealth Creation,Beginner Friendly,Mehta Equities
+R170,Medium,Medium,Capital Growth,Beginner Friendly,Anand Rathi
+R171,Medium,High,Passive Income,Low Cost,Antique Stock Broking
+R172,Medium,Low,Wealth Creation,Low Cost,AUM Capital
+R173,Low,High,Retirement,Research,Bajaj Broking
+R174,High,High,Wealth Creation,Trading,CapitalVia
+R175,Medium,Medium,Wealth Creation,Beginner Friendly,Client Associates
+R176,Medium,Medium,Retirement,Trading,Elite Wealth
+R177,Low,Low,Wealth Creation,Trading,Fairwealth
+R178,Medium,Low,Passive Income,Low Cost,GCL Securities
+R179,Low,Medium,Wealth Creation,Low Cost,Hensex Securities
+R180,High,High,Passive Income,Low Cost,IIFL Securities
+R181,Low,Medium,Capital Growth,Trading,InCred Money
+R182,High,High,Wealth Creation,Low Cost,India Infoline
+R183,Low,High,Retirement,Trading,JRG Securities
+R184,Medium,High,Retirement,Research,Karvy Online
+R185,Low,High,Capital Growth,Research,Keynote Capitals
+R186,High,High,Capital Growth,Trading,Khambatta Securities
+R187,Low,High,Passive Income,Beginner Friendly,Mangal Keshav
+R188,Low,Low,Retirement,Low Cost,Mirae Asset Securities
+R189,Medium,Low,Wealth Creation,Trading,Monarch Networth
+R190,Low,Medium,Passive Income,Low Cost,Mosl Wealth
+R191,Medium,Low,Retirement,Beginner Friendly,Nirmal Bang
+R192,High,Medium,Retirement,Beginner Friendly,OJAS Capital
+R193,High,Low,Wealth Creation,Research,Paterson Securities
+R194,Medium,Medium,Wealth Creation,Research,PNB Gilts Broking
+R195,Low,High,Retirement,Beginner Friendly,RR Equity
+R196,Medium,High,Passive Income,Low Cost,SKI Capital
+R197,Low,Medium,Passive Income,Trading,SMC Comtrade
+R198,High,High,Passive Income,Trading,Spark Capital
+R199,High,Low,Passive Income,Trading,SSJ Finance
+R200,Medium,High,Capital Growth,Low Cost,Systematix Shares
+R201,High,Low,Capital Growth,Trading,Zerodha
+R202,Low,High,Passive Income,Beginner Friendly,Groww
+R203,Medium,Medium,Wealth Creation,Low Cost,Angel One
+R204,Low,High,Capital Growth,Research,Upstox
+R205,Medium,High,Capital Growth,Low Cost,ICICI Direct
+R206,Low,High,Retirement,Beginner Friendly,HDFC Sky
+R207,Medium,Medium,Wealth Creation,Beginner Friendly,Motilal Oswal
+R208,Medium,Low,Passive Income,Beginner Friendly,5paisa
+R209,High,Low,Capital Growth,Research,Kotak Securities
+R210,High,Low,Capital Growth,Trading,Sharekhan
+R211,Low,High,Wealth Creation,Trading,Axis Direct
+R212,High,Low,Passive Income,Low Cost,SBI Securities
+R213,High,Low,Passive Income,Research,Dhan
+R214,Low,High,Retirement,Research,Fyers
+R215,High,High,Wealth Creation,Beginner Friendly,Alice Blue
+R216,High,High,Wealth Creation,Trading,Paytm Money
+R217,High,Medium,Retirement,Trading,Nuvama Wealth
+R218,Low,Low,Retirement,Low Cost,Geojit Financial
+R219,Low,Medium,Retirement,Low Cost,Religare Broking
+R220,High,Low,Passive Income,Low Cost,Ventura Securities
+R221,Low,Medium,Passive Income,Research,SMC Global
+R222,High,Medium,Capital Growth,Trading,Choice Broking
+R223,High,Medium,Retirement,Low Cost,TradeSmart
+R224,High,High,Wealth Creation,Trading,m.Stock
+R225,High,High,Retirement,Trading,Finvasia
+R226,Medium,Low,Capital Growth,Beginner Friendly,Samco Securities
+R227,Medium,High,Capital Growth,Low Cost,Master Trust
+R228,Medium,High,Retirement,Trading,Arihant Capital
+R229,Medium,High,Capital Growth,Low Cost,Aditya Birla Money
+R230,Low,High,Wealth Creation,Low Cost,Marwadi Shares
+R231,High,High,Capital Growth,Research,Prabhudas Lilladher
+R232,Medium,Low,Capital Growth,Beginner Friendly,Edelweiss Broking
+R233,Low,Medium,Capital Growth,Trading,Emkay Global
+R234,Medium,High,Passive Income,Low Cost,JM Financial
+R235,High,Medium,Passive Income,Low Cost,PhillipCapital
+R236,Medium,High,Capital Growth,Research,Globe Capital
+R237,Low,High,Passive Income,Beginner Friendly,Hem Securities
+R238,High,Medium,Retirement,Beginner Friendly,Jainam Broking
+R239,Medium,High,Retirement,Low Cost,LKP Securities
+R240,Medium,Low,Wealth Creation,Low Cost,Tradebulls
+R241,Medium,Medium,Passive Income,Beginner Friendly,Way2Wealth
+R242,High,Medium,Passive Income,Low Cost,Sushil Finance
+R243,High,High,Wealth Creation,Beginner Friendly,Bonanza Portfolio
+R244,Medium,Low,Passive Income,Research,Trustline
+R245,Low,High,Capital Growth,Trading,Profitmart
+R246,Medium,Low,Retirement,Research,SAS Online
+R247,High,Low,Retirement,Trading,Wisdom Capital
+R248,Medium,High,Passive Income,Beginner Friendly,Tradejini
+R249,Low,Low,Capital Growth,Beginner Friendly,ProStocks
+R250,Low,High,Capital Growth,Low Cost,RKSV Securities
+R251,Medium,Low,Retirement,Research,Astha Trade
+R252,High,High,Capital Growth,Beginner Friendly,Zebu
+R253,Medium,Low,Retirement,Research,Firstock
+R254,Medium,Medium,Retirement,Trading,Centrum Broking
+R255,Low,Low,Wealth Creation,Low Cost,KIFS Trade
+R256,Medium,Low,Retirement,Beginner Friendly,Networth Stock
+R257,High,High,Capital Growth,Trading,Oracle Broking
+R258,High,Low,Wealth Creation,Research,RMoney
+R259,Medium,High,Retirement,Low Cost,Unicon Securities
+R260,High,Medium,Retirement,Low Cost,VNS Finance
+R261,Low,High,Wealth Creation,Trading,BP Equities
+R262,Medium,High,Capital Growth,Trading,Dynamic Equities
+R263,Low,Medium,Capital Growth,Low Cost,Inventure Growth
+R264,High,Low,Capital Growth,Low Cost,Achiievers Finance
+R265,Low,High,Retirement,Beginner Friendly,Almondz Global
+R266,High,Low,Retirement,Trading,Indiabulls Ventures
+R267,Low,Medium,Passive Income,Low Cost,Canara Robeco Securities
+R268,High,Medium,Passive Income,Trading,IL&FS Securities
+R269,Low,Low,Retirement,Research,Mehta Equities
+R270,Low,High,Retirement,Beginner Friendly,Anand Rathi
+R271,Medium,Medium,Retirement,Beginner Friendly,Antique Stock Broking
+R272,Low,High,Wealth Creation,Beginner Friendly,AUM Capital
+R273,High,Low,Capital Growth,Low Cost,Bajaj Broking
+R274,Low,Low,Wealth Creation,Low Cost,CapitalVia
+R275,High,Medium,Passive Income,Trading,Client Associates
+R276,Medium,High,Wealth Creation,Beginner Friendly,Elite Wealth
+R277,High,High,Retirement,Beginner Friendly,Fairwealth
+R278,Low,Low,Wealth Creation,Research,GCL Securities
+R279,Medium,High,Capital Growth,Trading,Hensex Securities
+R280,Low,Low,Retirement,Beginner Friendly,IIFL Securities
+R281,Medium,Medium,Retirement,Low Cost,InCred Money
+R282,High,Low,Capital Growth,Low Cost,India Infoline
+R283,Low,Medium,Capital Growth,Beginner Friendly,JRG Securities
+R284,Low,Medium,Retirement,Research,Karvy Online
+R285,Low,Medium,Passive Income,Low Cost,Keynote Capitals
+R286,Low,High,Wealth Creation,Research,Khambatta Securities
+R287,High,High,Capital Growth,Beginner Friendly,Mangal Keshav
+R288,Medium,High,Retirement,Trading,Mirae Asset Securities
+R289,Medium,Low,Wealth Creation,Beginner Friendly,Monarch Networth
+R290,Low,Low,Wealth Creation,Beginner Friendly,Mosl Wealth
+R291,Low,Low,Passive Income,Beginner Friendly,Nirmal Bang
+R292,Low,Medium,Wealth Creation,Low Cost,OJAS Capital
+R293,High,Low,Capital Growth,Trading,Paterson Securities
+R294,High,Medium,Passive Income,Beginner Friendly,PNB Gilts Broking
+R295,Low,Low,Wealth Creation,Research,RR Equity
+R296,Low,Low,Wealth Creation,Trading,SKI Capital
+R297,Medium,Medium,Wealth Creation,Low Cost,SMC Comtrade
+R298,Medium,High,Wealth Creation,Trading,Spark Capital
+R299,Medium,Medium,Retirement,Trading,SSJ Finance
+R300,High,Low,Retirement,Research,Systematix Shares

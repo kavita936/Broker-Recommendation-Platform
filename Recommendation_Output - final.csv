@@ -1,0 +1,1001 @@
+User_ID,Income_LPA,Risk_Appetite,Goal,Recommended_Broker,Recommendation_Score,Rank
+U0001,40,Low,Retirement,Hensex Securities,75,1
+U0002,28,Low,Retirement,VNS Finance,80,1
+U0003,27,Medium,Capital Growth,Samco Securities,78,1
+U0004,22,Low,Passive Income,SSJ Finance,97,1
+U0005,33,Medium,Retirement,Profitmart,99,1
+U0006,34,Low,Wealth Creation,Mirae Asset Securities,98,1
+U0007,46,High,Capital Growth,VNS Finance,75,1
+U0008,17,Medium,Passive Income,OJAS Capital,75,1
+U0009,44,Medium,Wealth Creation,Jainam Broking,95,1
+U0010,46,High,Wealth Creation,5paisa,91,1
+U0011,15,Medium,Wealth Creation,InCred Money,78,1
+U0012,30,Low,Retirement,Dynamic Equities,87,1
+U0013,31,Medium,Wealth Creation,Sushil Finance,94,1
+U0014,43,Medium,Passive Income,Arihant Capital,77,1
+U0015,50,Medium,Retirement,Fairwealth,78,1
+U0016,8,High,Retirement,Angel One,95,1
+U0017,27,Medium,Wealth Creation,Emkay Global,95,1
+U0018,39,Low,Capital Growth,5paisa,85,1
+U0019,35,High,Passive Income,Angel One,83,1
+U0020,46,Low,Retirement,Alice Blue,98,1
+U0021,15,Low,Wealth Creation,Achiievers Finance,86,1
+U0022,8,High,Wealth Creation,Centrum Broking,95,1
+U0023,45,High,Passive Income,Mirae Asset Securities,87,1
+U0024,29,Medium,Passive Income,Astha Trade,85,1
+U0025,22,High,Wealth Creation,Oracle Broking,90,1
+U0026,24,Low,Retirement,Master Trust,79,1
+U0027,38,High,Passive Income,Karvy Online,78,1
+U0028,5,Medium,Passive Income,Achiievers Finance,90,1
+U0029,18,Medium,Retirement,RR Equity,88,1
+U0030,24,Medium,Retirement,Master Trust,80,1
+U0031,6,High,Retirement,Choice Broking,76,1
+U0032,31,Medium,Wealth Creation,Centrum Broking,80,1
+U0033,16,Low,Wealth Creation,Spark Capital,89,1
+U0034,46,Medium,Capital Growth,Sharekhan,89,1
+U0035,35,Low,Capital Growth,VNS Finance,77,1
+U0036,37,Low,Capital Growth,Keynote Capitals,84,1
+U0037,10,Medium,Capital Growth,Bonanza Portfolio,78,1
+U0038,4,High,Capital Growth,Dynamic Equities,87,1
+U0039,8,Low,Passive Income,Mangal Keshav,92,1
+U0040,45,High,Capital Growth,IL&FS Securities,75,1
+U0041,48,High,Wealth Creation,SSJ Finance,84,1
+U0042,20,Low,Passive Income,Khambatta Securities,94,1
+U0043,49,Low,Passive Income,TradeSmart,98,1
+U0044,49,Low,Wealth Creation,Sushil Finance,97,1
+U0045,8,Low,Capital Growth,Axis Direct,95,1
+U0046,42,High,Retirement,Bonanza Portfolio,75,1
+U0047,44,Medium,Wealth Creation,Globe Capital,88,1
+U0048,17,Low,Wealth Creation,Hem Securities,81,1
+U0049,31,High,Capital Growth,Angel One,77,1
+U0050,22,High,Wealth Creation,Angel One,93,1
+U0051,30,High,Wealth Creation,Axis Direct,82,1
+U0052,47,Medium,Wealth Creation,Groww,90,1
+U0053,40,High,Passive Income,Firstock,79,1
+U0054,33,Medium,Passive Income,TradeSmart,98,1
+U0055,12,High,Retirement,Spark Capital,81,1
+U0056,43,High,Wealth Creation,Paytm Money,84,1
+U0057,43,Low,Capital Growth,InCred Money,91,1
+U0058,29,Medium,Wealth Creation,Tradebulls,87,1
+U0059,11,Medium,Passive Income,VNS Finance,97,1
+U0060,50,Medium,Passive Income,Profitmart,97,1
+U0061,15,High,Passive Income,Paterson Securities,85,1
+U0062,14,High,Wealth Creation,SKI Capital,78,1
+U0063,47,Medium,Capital Growth,Geojit Financial,82,1
+U0064,4,Low,Capital Growth,PhillipCapital,94,1
+U0065,25,Medium,Capital Growth,Antique Stock Broking,78,1
+U0066,10,Low,Capital Growth,HDFC Sky,99,1
+U0067,15,Low,Passive Income,Aditya Birla Money,76,1
+U0068,21,Low,Passive Income,Ventura Securities,88,1
+U0069,29,High,Passive Income,Angel One,86,1
+U0070,20,High,Capital Growth,Religare Broking,98,1
+U0071,6,Low,Passive Income,SSJ Finance,77,1
+U0072,38,Medium,Wealth Creation,Motilal Oswal,96,1
+U0073,11,Low,Retirement,Mirae Asset Securities,92,1
+U0074,16,High,Wealth Creation,Finvasia,86,1
+U0075,21,High,Retirement,Finvasia,92,1
+U0076,4,Low,Wealth Creation,Keynote Capitals,89,1
+U0077,20,Low,Wealth Creation,Canara Robeco Securities,98,1
+U0078,4,High,Retirement,CapitalVia,96,1
+U0079,14,Medium,Capital Growth,Monarch Networth,93,1
+U0080,36,High,Retirement,Karvy Online,84,1
+U0081,23,Low,Capital Growth,CapitalVia,80,1
+U0082,49,Medium,Wealth Creation,IL&FS Securities,77,1
+U0083,38,Low,Capital Growth,Dynamic Equities,81,1
+U0084,44,Medium,Passive Income,Upstox,90,1
+U0085,29,Low,Retirement,Aditya Birla Money,96,1
+U0086,23,Low,Wealth Creation,SKI Capital,87,1
+U0087,21,High,Wealth Creation,IIFL Securities,91,1
+U0088,11,Low,Passive Income,Sharekhan,99,1
+U0089,39,High,Retirement,Trustline,92,1
+U0090,16,Low,Capital Growth,Mosl Wealth,80,1
+U0091,25,Low,Retirement,AUM Capital,81,1
+U0092,36,High,Capital Growth,Elite Wealth,91,1
+U0093,27,Medium,Wealth Creation,Ventura Securities,89,1
+U0094,7,Low,Capital Growth,SSJ Finance,82,1
+U0095,13,Low,Capital Growth,m.Stock,87,1
+U0096,40,Medium,Passive Income,Centrum Broking,80,1
+U0097,37,High,Capital Growth,PhillipCapital,96,1
+U0098,42,Medium,Wealth Creation,Fairwealth,91,1
+U0099,23,Low,Retirement,Angel One,77,1
+U0100,23,Medium,Passive Income,Mosl Wealth,96,1
+U0101,4,Low,Retirement,InCred Money,87,1
+U0102,13,Medium,Retirement,BP Equities,76,1
+U0103,26,Medium,Passive Income,Zebu,92,1
+U0104,5,Low,Passive Income,JM Financial,84,1
+U0105,30,High,Capital Growth,ProStocks,77,1
+U0106,23,Medium,Passive Income,Tradejini,98,1
+U0107,39,Low,Capital Growth,RMoney,93,1
+U0108,33,Low,Retirement,Prabhudas Lilladher,81,1
+U0109,6,Medium,Wealth Creation,Edelweiss Broking,77,1
+U0110,27,Low,Passive Income,Firstock,94,1
+U0111,44,Medium,Passive Income,Zebu,91,1
+U0112,7,Medium,Passive Income,ProStocks,93,1
+U0113,41,Medium,Capital Growth,Systematix Shares,79,1
+U0114,34,Medium,Wealth Creation,Fyers,82,1
+U0115,40,Medium,Passive Income,Axis Direct,84,1
+U0116,4,High,Retirement,AUM Capital,90,1
+U0117,19,Low,Wealth Creation,CapitalVia,95,1
+U0118,36,High,Retirement,Religare Broking,98,1
+U0119,16,Low,Passive Income,Dhan,94,1
+U0120,35,Medium,Passive Income,Arihant Capital,88,1
+U0121,22,High,Capital Growth,SAS Online,78,1
+U0122,30,Low,Wealth Creation,Systematix Shares,96,1
+U0123,32,Medium,Retirement,VNS Finance,77,1
+U0124,33,Medium,Passive Income,Nirmal Bang,82,1
+U0125,38,Medium,Capital Growth,Globe Capital,83,1
+U0126,33,High,Passive Income,SSJ Finance,75,1
+U0127,32,High,Passive Income,HDFC Sky,91,1
+U0128,43,High,Retirement,Edelweiss Broking,88,1
+U0129,26,High,Wealth Creation,Tradebulls,89,1
+U0130,12,High,Wealth Creation,Religare Broking,81,1
+U0131,4,Medium,Wealth Creation,Ventura Securities,95,1
+U0132,39,Medium,Wealth Creation,Sushil Finance,91,1
+U0133,3,Low,Passive Income,Unicon Securities,76,1
+U0134,7,Low,Wealth Creation,Dhan,76,1
+U0135,48,High,Capital Growth,Mirae Asset Securities,81,1
+U0136,6,High,Retirement,Paterson Securities,92,1
+U0137,31,High,Capital Growth,Dynamic Equities,90,1
+U0138,10,Medium,Capital Growth,Dhan,93,1
+U0139,17,Low,Passive Income,Karvy Online,85,1
+U0140,32,Low,Retirement,IL&FS Securities,96,1
+U0141,21,Medium,Wealth Creation,InCred Money,78,1
+U0142,6,Low,Capital Growth,Edelweiss Broking,99,1
+U0143,34,High,Retirement,IIFL Securities,98,1
+U0144,49,Medium,Capital Growth,Prabhudas Lilladher,78,1
+U0145,46,High,Retirement,Achiievers Finance,93,1
+U0146,6,Low,Capital Growth,Mirae Asset Securities,95,1
+U0147,6,Medium,Capital Growth,RKSV Securities,75,1
+U0148,8,Medium,Capital Growth,Upstox,79,1
+U0149,50,Low,Retirement,India Infoline,85,1
+U0150,39,High,Retirement,Trustline,79,1
+U0151,13,Medium,Wealth Creation,Ventura Securities,88,1
+U0152,22,Medium,Retirement,JRG Securities,94,1
+U0153,13,Low,Retirement,CapitalVia,78,1
+U0154,5,High,Passive Income,Geojit Financial,75,1
+U0155,19,High,Passive Income,Firstock,75,1
+U0156,41,Medium,Passive Income,Groww,84,1
+U0157,29,Low,Passive Income,Nuvama Wealth,91,1
+U0158,3,Medium,Passive Income,Jainam Broking,77,1
+U0159,34,High,Wealth Creation,Axis Direct,93,1
+U0160,26,Low,Passive Income,India Infoline,85,1
+U0161,42,Low,Wealth Creation,Globe Capital,91,1
+U0162,26,High,Retirement,Nuvama Wealth,75,1
+U0163,40,Medium,Passive Income,Karvy Online,83,1
+U0164,27,Medium,Passive Income,Sharekhan,85,1
+U0165,33,Medium,Capital Growth,TradeSmart,88,1
+U0166,24,High,Wealth Creation,Nuvama Wealth,96,1
+U0167,5,Low,Passive Income,Kotak Securities,83,1
+U0168,15,Low,Passive Income,Samco Securities,86,1
+U0169,48,Low,Retirement,Fairwealth,94,1
+U0170,42,High,Wealth Creation,PNB Gilts Broking,91,1
+U0171,29,Low,Wealth Creation,Karvy Online,80,1
+U0172,49,High,Retirement,Centrum Broking,98,1
+U0173,27,Medium,Passive Income,Aditya Birla Money,81,1
+U0174,45,High,Retirement,JRG Securities,96,1
+U0175,28,Medium,Passive Income,Alice Blue,87,1
+U0176,30,Medium,Passive Income,Nuvama Wealth,83,1
+U0177,26,Medium,Wealth Creation,Emkay Global,78,1
+U0178,26,Low,Capital Growth,SMC Comtrade,81,1
+U0179,8,Low,Capital Growth,SKI Capital,96,1
+U0180,14,Low,Passive Income,Globe Capital,90,1
+U0181,29,High,Capital Growth,Sharekhan,85,1
+U0182,49,Low,Wealth Creation,Almondz Global,80,1
+U0183,30,High,Wealth Creation,Motilal Oswal,97,1
+U0184,41,Medium,Retirement,Inventure Growth,88,1
+U0185,37,Medium,Retirement,IIFL Securities,82,1
+U0186,38,High,Passive Income,OJAS Capital,94,1
+U0187,35,Medium,Passive Income,Mehta Equities,92,1
+U0188,49,High,Passive Income,Mehta Equities,92,1
+U0189,20,High,Passive Income,Finvasia,93,1
+U0190,43,Medium,Wealth Creation,Spark Capital,75,1
+U0191,33,Medium,Wealth Creation,Zerodha,93,1
+U0192,21,High,Wealth Creation,InCred Money,78,1
+U0193,37,Low,Passive Income,IIFL Securities,76,1
+U0194,10,Low,Capital Growth,Kotak Securities,97,1
+U0195,21,Medium,Retirement,Mehta Equities,83,1
+U0196,3,Medium,Retirement,Alice Blue,92,1
+U0197,32,Low,Passive Income,Client Associates,92,1
+U0198,25,High,Wealth Creation,Tradebulls,92,1
+U0199,44,Medium,Retirement,Master Trust,85,1
+U0200,5,Low,Retirement,Finvasia,89,1
+U0201,47,High,Wealth Creation,Indiabulls Ventures,92,1
+U0202,46,High,Retirement,JRG Securities,84,1
+U0203,25,Medium,Retirement,Karvy Online,95,1
+U0204,36,High,Capital Growth,Centrum Broking,92,1
+U0205,46,High,Wealth Creation,Keynote Capitals,77,1
+U0206,21,High,Capital Growth,Firstock,92,1
+U0207,16,High,Passive Income,RR Equity,95,1
+U0208,35,High,Retirement,Systematix Shares,85,1
+U0209,23,High,Passive Income,PNB Gilts Broking,76,1
+U0210,19,Low,Retirement,RMoney,89,1
+U0211,24,Medium,Wealth Creation,Indiabulls Ventures,97,1
+U0212,7,Low,Capital Growth,IL&FS Securities,93,1
+U0213,5,Low,Passive Income,Aditya Birla Money,98,1
+U0214,46,Low,Passive Income,Centrum Broking,94,1
+U0215,38,Medium,Wealth Creation,Ventura Securities,81,1
+U0216,27,Low,Wealth Creation,Mangal Keshav,89,1
+U0217,33,Medium,Passive Income,Almondz Global,99,1
+U0218,8,Medium,Capital Growth,Wisdom Capital,75,1
+U0219,50,Medium,Retirement,GCL Securities,97,1
+U0220,45,High,Wealth Creation,Upstox,82,1
+U0221,13,Medium,Wealth Creation,Mangal Keshav,85,1
+U0222,43,Medium,Passive Income,HDFC Sky,93,1
+U0223,38,Low,Capital Growth,Mangal Keshav,98,1
+U0224,16,Medium,Capital Growth,IIFL Securities,93,1
+U0225,29,Medium,Capital Growth,Dynamic Equities,88,1
+U0226,30,Low,Capital Growth,Groww,93,1
+U0227,20,High,Passive Income,SBI Securities,84,1
+U0228,28,High,Capital Growth,SSJ Finance,99,1
+U0229,16,Medium,Retirement,Networth Stock,83,1
+U0230,15,High,Retirement,Astha Trade,86,1
+U0231,49,Low,Passive Income,Mangal Keshav,79,1
+U0232,39,Low,Capital Growth,Angel One,78,1
+U0233,3,Medium,Passive Income,Zerodha,84,1
+U0234,48,High,Retirement,Alice Blue,93,1
+U0235,44,Medium,Retirement,Indiabulls Ventures,83,1
+U0236,49,Low,Capital Growth,Hensex Securities,97,1
+U0237,50,Medium,Capital Growth,Khambatta Securities,77,1
+U0238,14,High,Passive Income,Zerodha,99,1
+U0239,30,Low,Wealth Creation,RR Equity,89,1
+U0240,45,Medium,Passive Income,Karvy Online,75,1
+U0241,6,Medium,Capital Growth,Choice Broking,79,1
+U0242,50,Low,Wealth Creation,Fairwealth,76,1
+U0243,34,Medium,Retirement,Keynote Capitals,79,1
+U0244,28,Medium,Capital Growth,RMoney,78,1
+U0245,39,Medium,Capital Growth,VNS Finance,83,1
+U0246,29,Medium,Wealth Creation,CapitalVia,88,1
+U0247,24,High,Capital Growth,Anand Rathi,99,1
+U0248,9,High,Capital Growth,Khambatta Securities,97,1
+U0249,3,Low,Wealth Creation,SSJ Finance,86,1
+U0250,25,High,Passive Income,Centrum Broking,84,1
+U0251,35,Medium,Retirement,Hem Securities,95,1
+U0252,4,High,Retirement,Inventure Growth,87,1
+U0253,48,High,Passive Income,m.Stock,89,1
+U0254,32,Medium,Retirement,Almondz Global,80,1
+U0255,5,High,Capital Growth,Indiabulls Ventures,79,1
+U0256,12,Low,Retirement,Religare Broking,81,1
+U0257,35,High,Retirement,IL&FS Securities,87,1
+U0258,44,Low,Capital Growth,Jainam Broking,79,1
+U0259,7,Medium,Retirement,Choice Broking,94,1
+U0260,37,Medium,Wealth Creation,VNS Finance,85,1
+U0261,16,Medium,Wealth Creation,SBI Securities,75,1
+U0262,37,Medium,Wealth Creation,Spark Capital,99,1
+U0263,43,Medium,Wealth Creation,IIFL Securities,96,1
+U0264,27,Low,Capital Growth,SBI Securities,83,1
+U0265,49,Medium,Passive Income,m.Stock,93,1
+U0266,46,High,Passive Income,IIFL Securities,86,1
+U0267,19,Low,Wealth Creation,TradeSmart,76,1
+U0268,31,High,Wealth Creation,Upstox,81,1
+U0269,34,Low,Retirement,CapitalVia,89,1
+U0270,12,Medium,Retirement,Fairwealth,85,1
+U0271,23,Medium,Wealth Creation,Oracle Broking,83,1
+U0272,41,Medium,Wealth Creation,Systematix Shares,99,1
+U0273,5,Low,Capital Growth,SMC Global,76,1
+U0274,43,Medium,Capital Growth,Religare Broking,85,1
+U0275,15,Medium,Retirement,Indiabulls Ventures,95,1
+U0276,42,High,Passive Income,Dynamic Equities,85,1
+U0277,11,High,Retirement,Way2Wealth,78,1
+U0278,45,High,Wealth Creation,Paytm Money,87,1
+U0279,23,Medium,Passive Income,Nuvama Wealth,96,1
+U0280,34,Low,Retirement,Way2Wealth,91,1
+U0281,47,Low,Capital Growth,Religare Broking,91,1
+U0282,44,Low,Retirement,SMC Comtrade,89,1
+U0283,42,Medium,Wealth Creation,IL&FS Securities,88,1
+U0284,49,High,Retirement,SAS Online,87,1
+U0285,25,High,Passive Income,Keynote Capitals,94,1
+U0286,8,Medium,Retirement,Paterson Securities,95,1
+U0287,11,High,Capital Growth,Ventura Securities,90,1
+U0288,29,Low,Wealth Creation,Paytm Money,91,1
+U0289,5,Medium,Passive Income,SMC Global,76,1
+U0290,7,Low,Retirement,TradeSmart,95,1
+U0291,6,High,Retirement,Elite Wealth,97,1
+U0292,41,Medium,Wealth Creation,Paterson Securities,93,1
+U0293,17,Low,Retirement,5paisa,98,1
+U0294,27,High,Capital Growth,SKI Capital,93,1
+U0295,41,High,Passive Income,Karvy Online,94,1
+U0296,34,Low,Passive Income,Spark Capital,92,1
+U0297,5,Low,Capital Growth,Motilal Oswal,85,1
+U0298,41,High,Retirement,India Infoline,90,1
+U0299,36,Medium,Wealth Creation,Edelweiss Broking,99,1
+U0300,39,Low,Passive Income,RMoney,83,1
+U0301,47,Low,Capital Growth,Upstox,78,1
+U0302,49,Medium,Capital Growth,Marwadi Shares,78,1
+U0303,12,High,Capital Growth,Canara Robeco Securities,78,1
+U0304,34,Low,Wealth Creation,Astha Trade,77,1
+U0305,22,High,Wealth Creation,Canara Robeco Securities,78,1
+U0306,23,Medium,Passive Income,Nuvama Wealth,84,1
+U0307,37,Medium,Passive Income,Elite Wealth,80,1
+U0308,19,Low,Wealth Creation,Zebu,99,1
+U0309,12,Low,Retirement,SBI Securities,92,1
+U0310,18,Low,Passive Income,Globe Capital,86,1
+U0311,33,High,Retirement,m.Stock,93,1
+U0312,22,Medium,Capital Growth,SAS Online,94,1
+U0313,7,Medium,Capital Growth,Karvy Online,77,1
+U0314,31,Low,Retirement,ICICI Direct,92,1
+U0315,18,Low,Wealth Creation,Tradebulls,94,1
+U0316,27,High,Retirement,Dynamic Equities,86,1
+U0317,41,High,Wealth Creation,Mirae Asset Securities,83,1
+U0318,48,Low,Capital Growth,Axis Direct,97,1
+U0319,29,Low,Passive Income,CapitalVia,97,1
+U0320,46,Medium,Passive Income,Antique Stock Broking,82,1
+U0321,50,Low,Capital Growth,VNS Finance,90,1
+U0322,50,High,Retirement,Choice Broking,90,1
+U0323,29,High,Wealth Creation,Paterson Securities,98,1
+U0324,44,High,Passive Income,Sharekhan,89,1
+U0325,30,Low,Retirement,RMoney,83,1
+U0326,29,Medium,Passive Income,LKP Securities,80,1
+U0327,17,Low,Passive Income,Emkay Global,81,1
+U0328,49,High,Wealth Creation,Trustline,88,1
+U0329,25,Medium,Capital Growth,BP Equities,79,1
+U0330,38,High,Capital Growth,SMC Comtrade,89,1
+U0331,46,Medium,Wealth Creation,Edelweiss Broking,99,1
+U0332,23,Low,Wealth Creation,Fairwealth,79,1
+U0333,41,High,Wealth Creation,Finvasia,86,1
+U0334,48,Medium,Retirement,Systematix Shares,83,1
+U0335,42,Low,Passive Income,Indiabulls Ventures,86,1
+U0336,39,Medium,Capital Growth,Geojit Financial,99,1
+U0337,19,Medium,Capital Growth,Profitmart,75,1
+U0338,31,High,Wealth Creation,Sushil Finance,91,1
+U0339,42,High,Wealth Creation,ICICI Direct,81,1
+U0340,38,Low,Capital Growth,Sharekhan,76,1
+U0341,41,Low,Retirement,Profitmart,90,1
+U0342,20,High,Capital Growth,PhillipCapital,80,1
+U0343,6,Low,Passive Income,JM Financial,88,1
+U0344,45,Low,Capital Growth,IL&FS Securities,87,1
+U0345,47,Low,Retirement,Master Trust,87,1
+U0346,9,Low,Wealth Creation,IIFL Securities,92,1
+U0347,40,Medium,Retirement,SSJ Finance,89,1
+U0348,46,Medium,Capital Growth,JM Financial,86,1
+U0349,50,High,Capital Growth,Groww,87,1
+U0350,31,High,Capital Growth,Centrum Broking,94,1
+U0351,6,Medium,Retirement,Almondz Global,92,1
+U0352,34,Low,Passive Income,Client Associates,86,1
+U0353,18,Medium,Retirement,Centrum Broking,79,1
+U0354,22,Medium,Wealth Creation,Bonanza Portfolio,96,1
+U0355,42,High,Capital Growth,Oracle Broking,84,1
+U0356,29,High,Capital Growth,PhillipCapital,76,1
+U0357,38,Medium,Wealth Creation,Paytm Money,76,1
+U0358,44,Medium,Wealth Creation,Sushil Finance,82,1
+U0359,27,Medium,Wealth Creation,PhillipCapital,86,1
+U0360,23,Low,Wealth Creation,Oracle Broking,76,1
+U0361,32,Medium,Capital Growth,Anand Rathi,98,1
+U0362,49,High,Passive Income,Fyers,88,1
+U0363,14,Medium,Capital Growth,Wisdom Capital,94,1
+U0364,21,High,Wealth Creation,Monarch Networth,97,1
+U0365,20,Medium,Wealth Creation,Almondz Global,77,1
+U0366,40,Low,Wealth Creation,Canara Robeco Securities,78,1
+U0367,14,Low,Capital Growth,RKSV Securities,99,1
+U0368,36,Medium,Retirement,Indiabulls Ventures,97,1
+U0369,9,Low,Capital Growth,SAS Online,80,1
+U0370,27,Low,Capital Growth,Oracle Broking,81,1
+U0371,6,High,Retirement,InCred Money,87,1
+U0372,4,High,Retirement,IIFL Securities,98,1
+U0373,50,High,Wealth Creation,Fyers,91,1
+U0374,33,High,Passive Income,LKP Securities,81,1
+U0375,4,High,Passive Income,Firstock,99,1
+U0376,35,Medium,Capital Growth,Tradebulls,98,1
+U0377,15,Medium,Passive Income,Hensex Securities,85,1
+U0378,46,Low,Retirement,India Infoline,76,1
+U0379,21,Low,Wealth Creation,RMoney,76,1
+U0380,41,Medium,Wealth Creation,Oracle Broking,89,1
+U0381,25,Medium,Retirement,Upstox,97,1
+U0382,20,High,Capital Growth,Choice Broking,83,1
+U0383,47,Medium,Wealth Creation,Spark Capital,89,1
+U0384,10,Medium,Capital Growth,ICICI Direct,83,1
+U0385,19,High,Passive Income,Zerodha,90,1
+U0386,23,High,Passive Income,Karvy Online,85,1
+U0387,43,High,Capital Growth,Profitmart,82,1
+U0388,28,High,Passive Income,KIFS Trade,94,1
+U0389,16,High,Retirement,Tradebulls,96,1
+U0390,49,High,Wealth Creation,CapitalVia,96,1
+U0391,31,Medium,Passive Income,Wisdom Capital,91,1
+U0392,29,Medium,Passive Income,m.Stock,85,1
+U0393,5,High,Wealth Creation,HDFC Sky,93,1
+U0394,11,Medium,Wealth Creation,Indiabulls Ventures,93,1
+U0395,22,Low,Passive Income,JM Financial,82,1
+U0396,38,Low,Passive Income,SMC Comtrade,85,1
+U0397,28,Low,Wealth Creation,Tradejini,82,1
+U0398,47,High,Wealth Creation,RKSV Securities,79,1
+U0399,19,Low,Wealth Creation,Elite Wealth,75,1
+U0400,43,Low,Retirement,Unicon Securities,77,1
+U0401,9,Low,Passive Income,IL&FS Securities,96,1
+U0402,6,Low,Wealth Creation,SKI Capital,95,1
+U0403,24,High,Capital Growth,Zerodha,91,1
+U0404,6,Low,Wealth Creation,OJAS Capital,87,1
+U0405,9,High,Capital Growth,Almondz Global,77,1
+U0406,11,Medium,Passive Income,GCL Securities,97,1
+U0407,45,High,Passive Income,Jainam Broking,78,1
+U0408,12,Low,Retirement,IIFL Securities,99,1
+U0409,50,Medium,Passive Income,SBI Securities,90,1
+U0410,8,Low,Capital Growth,LKP Securities,93,1
+U0411,14,High,Retirement,Dhan,83,1
+U0412,43,High,Capital Growth,Canara Robeco Securities,88,1
+U0413,25,High,Wealth Creation,PhillipCapital,84,1
+U0414,6,Medium,Capital Growth,Monarch Networth,85,1
+U0415,33,Low,Capital Growth,ICICI Direct,89,1
+U0416,4,Medium,Passive Income,Elite Wealth,97,1
+U0417,46,Low,Wealth Creation,Oracle Broking,86,1
+U0418,38,Medium,Wealth Creation,Unicon Securities,75,1
+U0419,24,High,Passive Income,5paisa,86,1
+U0420,37,Low,Passive Income,Dhan,93,1
+U0421,20,High,Passive Income,Tradejini,85,1
+U0422,5,Medium,Passive Income,Nuvama Wealth,98,1
+U0423,30,Low,Retirement,GCL Securities,89,1
+U0424,16,Medium,Passive Income,AUM Capital,90,1
+U0425,9,Medium,Retirement,Geojit Financial,98,1
+U0426,47,Low,Retirement,Almondz Global,82,1
+U0427,32,Low,Passive Income,Alice Blue,94,1
+U0428,42,Low,Passive Income,Antique Stock Broking,94,1
+U0429,41,Low,Wealth Creation,Samco Securities,77,1
+U0430,5,High,Passive Income,SMC Global,75,1
+U0431,20,Medium,Wealth Creation,Angel One,99,1
+U0432,15,High,Retirement,Systematix Shares,90,1
+U0433,11,High,Wealth Creation,Almondz Global,85,1
+U0434,40,High,Retirement,Hem Securities,96,1
+U0435,36,High,Wealth Creation,Nuvama Wealth,77,1
+U0436,36,Low,Passive Income,Hensex Securities,80,1
+U0437,17,Medium,Passive Income,Zebu,91,1
+U0438,36,Medium,Wealth Creation,Mirae Asset Securities,78,1
+U0439,34,Medium,Wealth Creation,Spark Capital,77,1
+U0440,7,Medium,Passive Income,CapitalVia,85,1
+U0441,34,Medium,Capital Growth,ICICI Direct,94,1
+U0442,26,Low,Wealth Creation,Marwadi Shares,76,1
+U0443,46,Medium,Retirement,Achiievers Finance,77,1
+U0444,10,Low,Retirement,Groww,79,1
+U0445,46,High,Capital Growth,Hem Securities,87,1
+U0446,23,Medium,Wealth Creation,Oracle Broking,89,1
+U0447,46,Low,Passive Income,OJAS Capital,89,1
+U0448,29,Medium,Retirement,India Infoline,77,1
+U0449,23,Medium,Passive Income,GCL Securities,75,1
+U0450,32,Medium,Retirement,Arihant Capital,94,1
+U0451,11,High,Wealth Creation,Axis Direct,92,1
+U0452,10,High,Capital Growth,Almondz Global,89,1
+U0453,30,Low,Passive Income,Profitmart,81,1
+U0454,21,Low,Retirement,Unicon Securities,83,1
+U0455,14,Medium,Retirement,SKI Capital,75,1
+U0456,45,High,Passive Income,ProStocks,99,1
+U0457,4,High,Passive Income,Hem Securities,89,1
+U0458,47,Low,Wealth Creation,5paisa,94,1
+U0459,26,Low,Retirement,Anand Rathi,93,1
+U0460,3,Low,Retirement,IL&FS Securities,96,1
+U0461,30,High,Wealth Creation,SMC Global,84,1
+U0462,26,High,Capital Growth,Unicon Securities,94,1
+U0463,13,Low,Capital Growth,TradeSmart,93,1
+U0464,5,High,Retirement,OJAS Capital,78,1
+U0465,26,Medium,Passive Income,Achiievers Finance,80,1
+U0466,20,Medium,Capital Growth,ICICI Direct,92,1
+U0467,47,Low,Capital Growth,Bajaj Broking,88,1
+U0468,12,High,Capital Growth,Way2Wealth,90,1
+U0469,43,Medium,Retirement,SBI Securities,89,1
+U0470,5,High,Wealth Creation,Aditya Birla Money,97,1
+U0471,7,High,Wealth Creation,Nirmal Bang,99,1
+U0472,49,Medium,Wealth Creation,Mangal Keshav,96,1
+U0473,44,Medium,Wealth Creation,LKP Securities,87,1
+U0474,7,Medium,Wealth Creation,InCred Money,88,1
+U0475,43,Medium,Passive Income,Client Associates,78,1
+U0476,9,Low,Passive Income,Hem Securities,97,1
+U0477,9,Medium,Passive Income,JM Financial,84,1
+U0478,44,Medium,Capital Growth,5paisa,93,1
+U0479,8,Low,Passive Income,RKSV Securities,81,1
+U0480,22,Low,Retirement,SMC Global,81,1
+U0481,18,High,Passive Income,Fairwealth,83,1
+U0482,48,Low,Retirement,RMoney,91,1
+U0483,28,Low,Capital Growth,Axis Direct,76,1
+U0484,10,Low,Passive Income,Globe Capital,98,1
+U0485,7,Low,Wealth Creation,Sharekhan,94,1
+U0486,16,Low,Retirement,Zerodha,81,1
+U0487,14,Low,Capital Growth,Astha Trade,93,1
+U0488,12,High,Capital Growth,ICICI Direct,80,1
+U0489,36,High,Retirement,Khambatta Securities,82,1
+U0490,32,Medium,Wealth Creation,Paytm Money,99,1
+U0491,12,High,Retirement,Bonanza Portfolio,85,1
+U0492,3,Low,Wealth Creation,Jainam Broking,90,1
+U0493,35,Medium,Passive Income,Mehta Equities,92,1
+U0494,31,Medium,Wealth Creation,Wisdom Capital,90,1
+U0495,37,High,Passive Income,m.Stock,92,1
+U0496,12,Medium,Capital Growth,Canara Robeco Securities,78,1
+U0497,48,High,Passive Income,m.Stock,84,1
+U0498,33,High,Wealth Creation,Keynote Capitals,91,1
+U0499,15,Medium,Passive Income,Wisdom Capital,86,1
+U0500,42,Medium,Retirement,Inventure Growth,86,1
+U0501,40,Medium,Retirement,SBI Securities,86,1
+U0502,29,Medium,Capital Growth,Tradebulls,82,1
+U0503,47,High,Retirement,Choice Broking,97,1
+U0504,44,High,Wealth Creation,Spark Capital,92,1
+U0505,42,High,Capital Growth,BP Equities,94,1
+U0506,9,High,Retirement,Geojit Financial,78,1
+U0507,38,Low,Wealth Creation,Nuvama Wealth,98,1
+U0508,24,Medium,Capital Growth,Motilal Oswal,97,1
+U0509,28,Low,Capital Growth,Keynote Capitals,76,1
+U0510,31,Low,Wealth Creation,PhillipCapital,90,1
+U0511,4,Medium,Wealth Creation,Antique Stock Broking,85,1
+U0512,35,High,Retirement,Wisdom Capital,83,1
+U0513,22,Low,Wealth Creation,Choice Broking,88,1
+U0514,25,Low,Capital Growth,Astha Trade,99,1
+U0515,12,High,Passive Income,Mirae Asset Securities,78,1
+U0516,20,Low,Wealth Creation,CapitalVia,94,1
+U0517,22,High,Wealth Creation,SMC Comtrade,80,1
+U0518,27,Low,Retirement,RMoney,82,1
+U0519,36,Low,Capital Growth,Elite Wealth,83,1
+U0520,13,Low,Wealth Creation,SKI Capital,87,1
+U0521,25,Medium,Wealth Creation,Spark Capital,96,1
+U0522,5,Medium,Retirement,Zerodha,95,1
+U0523,13,Medium,Capital Growth,Paytm Money,79,1
+U0524,31,High,Passive Income,Master Trust,92,1
+U0525,16,Medium,Passive Income,5paisa,85,1
+U0526,36,High,Passive Income,Sushil Finance,76,1
+U0527,23,High,Capital Growth,Achiievers Finance,88,1
+U0528,11,Low,Wealth Creation,InCred Money,89,1
+U0529,36,High,Passive Income,SAS Online,78,1
+U0530,11,Medium,Retirement,Mangal Keshav,85,1
+U0531,29,High,Passive Income,Anand Rathi,87,1
+U0532,15,Low,Capital Growth,Systematix Shares,89,1
+U0533,9,Medium,Wealth Creation,Hensex Securities,97,1
+U0534,8,Low,Retirement,Sharekhan,82,1
+U0535,12,High,Retirement,Tradejini,89,1
+U0536,31,High,Retirement,Fairwealth,88,1
+U0537,4,High,Capital Growth,SMC Comtrade,92,1
+U0538,18,Medium,Wealth Creation,Sharekhan,84,1
+U0539,33,Low,Passive Income,Master Trust,95,1
+U0540,6,Low,Capital Growth,Bonanza Portfolio,82,1
+U0541,39,High,Passive Income,Mangal Keshav,76,1
+U0542,5,Medium,Passive Income,Elite Wealth,85,1
+U0543,32,Medium,Wealth Creation,RKSV Securities,83,1
+U0544,21,Medium,Wealth Creation,Finvasia,85,1
+U0545,29,Medium,Passive Income,Indiabulls Ventures,96,1
+U0546,5,Medium,Passive Income,Indiabulls Ventures,82,1
+U0547,50,Low,Passive Income,Karvy Online,88,1
+U0548,50,Low,Capital Growth,Marwadi Shares,82,1
+U0549,37,High,Capital Growth,India Infoline,97,1
+U0550,13,Low,Passive Income,SKI Capital,97,1
+U0551,19,Medium,Capital Growth,Monarch Networth,81,1
+U0552,46,High,Capital Growth,Achiievers Finance,96,1
+U0553,37,High,Wealth Creation,Kotak Securities,81,1
+U0554,21,Medium,Passive Income,Ventura Securities,95,1
+U0555,31,Low,Capital Growth,Ventura Securities,79,1
+U0556,38,High,Wealth Creation,RR Equity,83,1
+U0557,36,Medium,Wealth Creation,Mehta Equities,95,1
+U0558,23,Medium,Capital Growth,Samco Securities,85,1
+U0559,46,Medium,Retirement,InCred Money,77,1
+U0560,9,Low,Wealth Creation,Marwadi Shares,75,1
+U0561,32,High,Wealth Creation,Trustline,99,1
+U0562,20,High,Capital Growth,JM Financial,77,1
+U0563,36,Low,Retirement,Spark Capital,80,1
+U0564,47,Low,Capital Growth,Choice Broking,90,1
+U0565,31,Medium,Wealth Creation,India Infoline,76,1
+U0566,3,High,Passive Income,India Infoline,93,1
+U0567,38,Low,Capital Growth,VNS Finance,98,1
+U0568,22,High,Retirement,Hem Securities,93,1
+U0569,23,Medium,Capital Growth,Emkay Global,75,1
+U0570,42,Medium,Retirement,SBI Securities,98,1
+U0571,38,High,Retirement,Tradebulls,77,1
+U0572,46,Medium,Capital Growth,Motilal Oswal,79,1
+U0573,18,Low,Passive Income,Zebu,90,1
+U0574,7,Low,Passive Income,Mehta Equities,97,1
+U0575,44,Medium,Retirement,Motilal Oswal,99,1
+U0576,33,Low,Wealth Creation,SBI Securities,96,1
+U0577,26,Medium,Wealth Creation,OJAS Capital,77,1
+U0578,17,Medium,Retirement,Arihant Capital,99,1
+U0579,21,Medium,Capital Growth,JM Financial,94,1
+U0580,3,Low,Retirement,Sushil Finance,92,1
+U0581,28,Low,Capital Growth,Sharekhan,75,1
+U0582,49,High,Passive Income,TradeSmart,76,1
+U0583,18,Medium,Wealth Creation,ICICI Direct,99,1
+U0584,39,High,Wealth Creation,BP Equities,84,1
+U0585,49,Medium,Wealth Creation,Spark Capital,90,1
+U0586,39,High,Retirement,AUM Capital,82,1
+U0587,7,Low,Retirement,Oracle Broking,78,1
+U0588,23,Medium,Wealth Creation,PhillipCapital,79,1
+U0589,13,Medium,Capital Growth,Mehta Equities,78,1
+U0590,8,Medium,Passive Income,Prabhudas Lilladher,88,1
+U0591,45,High,Wealth Creation,Bajaj Broking,95,1
+U0592,46,High,Passive Income,Mangal Keshav,85,1
+U0593,27,Medium,Wealth Creation,5paisa,99,1
+U0594,6,High,Retirement,TradeSmart,90,1
+U0595,20,Low,Retirement,Nirmal Bang,87,1
+U0596,36,High,Wealth Creation,Mosl Wealth,75,1
+U0597,22,Medium,Passive Income,Astha Trade,94,1
+U0598,18,High,Capital Growth,Firstock,98,1
+U0599,16,Low,Capital Growth,Mehta Equities,94,1
+U0600,18,High,Capital Growth,Almondz Global,86,1
+U0601,20,Low,Retirement,PNB Gilts Broking,78,1
+U0602,7,Medium,Capital Growth,IIFL Securities,96,1
+U0603,8,High,Retirement,Networth Stock,76,1
+U0604,10,Medium,Retirement,VNS Finance,81,1
+U0605,16,Medium,Wealth Creation,Achiievers Finance,97,1
+U0606,37,High,Wealth Creation,AUM Capital,80,1
+U0607,47,High,Capital Growth,RKSV Securities,81,1
+U0608,48,Low,Capital Growth,OJAS Capital,87,1
+U0609,39,Medium,Passive Income,Sharekhan,97,1
+U0610,23,Medium,Passive Income,Arihant Capital,77,1
+U0611,47,Medium,Passive Income,Prabhudas Lilladher,78,1
+U0612,40,Medium,Wealth Creation,Alice Blue,81,1
+U0613,22,Low,Wealth Creation,Inventure Growth,82,1
+U0614,6,Medium,Wealth Creation,Almondz Global,84,1
+U0615,48,High,Retirement,Arihant Capital,77,1
+U0616,4,High,Retirement,RMoney,83,1
+U0617,49,Medium,Retirement,India Infoline,81,1
+U0618,30,High,Passive Income,Astha Trade,97,1
+U0619,22,Low,Wealth Creation,VNS Finance,92,1
+U0620,38,High,Capital Growth,Motilal Oswal,93,1
+U0621,26,High,Retirement,SBI Securities,86,1
+U0622,39,High,Passive Income,India Infoline,87,1
+U0623,37,Low,Retirement,Groww,96,1
+U0624,8,High,Retirement,SSJ Finance,85,1
+U0625,6,Low,Retirement,Bonanza Portfolio,82,1
+U0626,27,Low,Wealth Creation,Achiievers Finance,99,1
+U0627,20,Low,Passive Income,SSJ Finance,77,1
+U0628,43,High,Capital Growth,Bonanza Portfolio,94,1
+U0629,5,High,Retirement,India Infoline,75,1
+U0630,21,High,Capital Growth,Fyers,95,1
+U0631,10,High,Capital Growth,Anand Rathi,77,1
+U0632,21,High,Wealth Creation,Karvy Online,83,1
+U0633,41,Low,Retirement,Angel One,80,1
+U0634,33,Low,Passive Income,InCred Money,97,1
+U0635,6,Low,Retirement,Bajaj Broking,86,1
+U0636,5,Low,Retirement,Bajaj Broking,96,1
+U0637,35,Medium,Passive Income,Upstox,94,1
+U0638,31,High,Retirement,Angel One,97,1
+U0639,27,Low,Passive Income,Zebu,95,1
+U0640,8,Low,Passive Income,Mangal Keshav,82,1
+U0641,13,High,Wealth Creation,Way2Wealth,86,1
+U0642,36,High,Wealth Creation,Alice Blue,86,1
+U0643,3,Medium,Capital Growth,Alice Blue,79,1
+U0644,5,Medium,Wealth Creation,Mirae Asset Securities,84,1
+U0645,44,Medium,Capital Growth,Axis Direct,96,1
+U0646,16,High,Wealth Creation,Antique Stock Broking,76,1
+U0647,37,High,Passive Income,Mirae Asset Securities,75,1
+U0648,4,Medium,Capital Growth,Sharekhan,79,1
+U0649,13,High,Capital Growth,Sharekhan,92,1
+U0650,11,High,Retirement,IIFL Securities,99,1
+U0651,30,Low,Passive Income,SBI Securities,80,1
+U0652,23,Medium,Capital Growth,SMC Comtrade,96,1
+U0653,39,High,Wealth Creation,Kotak Securities,85,1
+U0654,32,Low,Passive Income,Choice Broking,96,1
+U0655,17,High,Capital Growth,BP Equities,77,1
+U0656,28,Medium,Wealth Creation,Oracle Broking,91,1
+U0657,24,Medium,Wealth Creation,Astha Trade,89,1
+U0658,25,High,Passive Income,Mehta Equities,93,1
+U0659,20,Low,Passive Income,TradeSmart,77,1
+U0660,6,Low,Capital Growth,TradeSmart,87,1
+U0661,30,High,Passive Income,Centrum Broking,85,1
+U0662,4,High,Capital Growth,India Infoline,90,1
+U0663,19,High,Wealth Creation,m.Stock,75,1
+U0664,9,Low,Wealth Creation,Globe Capital,92,1
+U0665,21,Low,Retirement,Emkay Global,86,1
+U0666,5,High,Retirement,Arihant Capital,86,1
+U0667,43,Medium,Capital Growth,GCL Securities,87,1
+U0668,33,Medium,Passive Income,Sushil Finance,89,1
+U0669,28,Medium,Passive Income,Nirmal Bang,86,1
+U0670,30,Low,Capital Growth,ICICI Direct,77,1
+U0671,32,Low,Wealth Creation,Prabhudas Lilladher,95,1
+U0672,37,Low,Wealth Creation,Hensex Securities,79,1
+U0673,47,High,Wealth Creation,IIFL Securities,99,1
+U0674,20,High,Wealth Creation,Wisdom Capital,85,1
+U0675,4,Low,Capital Growth,Firstock,79,1
+U0676,5,Medium,Wealth Creation,Upstox,77,1
+U0677,12,High,Retirement,Mehta Equities,93,1
+U0678,37,High,Wealth Creation,PhillipCapital,97,1
+U0679,18,Low,Wealth Creation,Ventura Securities,81,1
+U0680,5,High,Retirement,Centrum Broking,85,1
+U0681,6,Low,Retirement,Hensex Securities,92,1
+U0682,21,Low,Capital Growth,Nirmal Bang,90,1
+U0683,22,Low,Wealth Creation,PNB Gilts Broking,84,1
+U0684,9,High,Capital Growth,Samco Securities,98,1
+U0685,40,Low,Wealth Creation,Kotak Securities,77,1
+U0686,12,High,Passive Income,Elite Wealth,85,1
+U0687,15,Medium,Retirement,Dynamic Equities,83,1
+U0688,43,Medium,Passive Income,Fyers,94,1
+U0689,6,Medium,Passive Income,Oracle Broking,80,1
+U0690,19,Low,Capital Growth,Wisdom Capital,90,1
+U0691,13,Medium,Passive Income,OJAS Capital,80,1
+U0692,26,Medium,Capital Growth,Tradebulls,97,1
+U0693,12,High,Passive Income,RKSV Securities,82,1
+U0694,9,Low,Passive Income,ICICI Direct,81,1
+U0695,31,High,Capital Growth,Fyers,76,1
+U0696,44,Medium,Passive Income,Ventura Securities,89,1
+U0697,39,High,Passive Income,Almondz Global,99,1
+U0698,37,High,Retirement,Hem Securities,76,1
+U0699,19,Low,Capital Growth,Anand Rathi,91,1
+U0700,35,Low,Capital Growth,Religare Broking,97,1
+U0701,12,High,Capital Growth,LKP Securities,88,1
+U0702,22,Low,Wealth Creation,Bajaj Broking,85,1
+U0703,7,Medium,Wealth Creation,IL&FS Securities,89,1
+U0704,30,Medium,Passive Income,BP Equities,96,1
+U0705,40,Low,Wealth Creation,JM Financial,82,1
+U0706,8,High,Capital Growth,Sharekhan,95,1
+U0707,29,High,Retirement,HDFC Sky,90,1
+U0708,27,High,Wealth Creation,Mehta Equities,77,1
+U0709,47,Low,Wealth Creation,Khambatta Securities,97,1
+U0710,32,Low,Passive Income,Angel One,80,1
+U0711,3,Medium,Capital Growth,Networth Stock,80,1
+U0712,45,High,Passive Income,Achiievers Finance,80,1
+U0713,26,High,Retirement,Jainam Broking,96,1
+U0714,7,Medium,Passive Income,Inventure Growth,80,1
+U0715,24,High,Passive Income,TradeSmart,99,1
+U0716,29,High,Retirement,Canara Robeco Securities,94,1
+U0717,20,Low,Capital Growth,Axis Direct,93,1
+U0718,24,Low,Retirement,Firstock,95,1
+U0719,42,High,Wealth Creation,Religare Broking,95,1
+U0720,47,Medium,Passive Income,Bonanza Portfolio,78,1
+U0721,38,Low,Capital Growth,Karvy Online,85,1
+U0722,45,Low,Wealth Creation,Firstock,77,1
+U0723,36,Low,Capital Growth,Upstox,98,1
+U0724,46,High,Capital Growth,Indiabulls Ventures,81,1
+U0725,44,Low,Wealth Creation,Hem Securities,86,1
+U0726,45,Medium,Wealth Creation,OJAS Capital,80,1
+U0727,22,High,Retirement,5paisa,83,1
+U0728,29,Medium,Passive Income,Angel One,83,1
+U0729,28,High,Capital Growth,SSJ Finance,83,1
+U0730,45,Low,Wealth Creation,Astha Trade,98,1
+U0731,27,High,Capital Growth,Master Trust,78,1
+U0732,40,Medium,Passive Income,TradeSmart,80,1
+U0733,50,Medium,Retirement,Unicon Securities,87,1
+U0734,4,Low,Retirement,Upstox,82,1
+U0735,26,Low,Passive Income,Nuvama Wealth,85,1
+U0736,3,Medium,Wealth Creation,Wisdom Capital,97,1
+U0737,4,Low,Wealth Creation,Karvy Online,79,1
+U0738,38,Low,Passive Income,SSJ Finance,89,1
+U0739,12,Medium,Capital Growth,Nuvama Wealth,94,1
+U0740,14,Low,Passive Income,SBI Securities,95,1
+U0741,33,High,Passive Income,Systematix Shares,84,1
+U0742,4,Low,Passive Income,Finvasia,92,1
+U0743,18,Medium,Retirement,Prabhudas Lilladher,89,1
+U0744,41,Medium,Passive Income,Emkay Global,99,1
+U0745,43,High,Retirement,Antique Stock Broking,83,1
+U0746,24,High,Capital Growth,CapitalVia,99,1
+U0747,16,High,Retirement,Zebu,79,1
+U0748,44,High,Capital Growth,Monarch Networth,77,1
+U0749,46,Medium,Retirement,Hem Securities,97,1
+U0750,27,Low,Wealth Creation,Hem Securities,98,1
+U0751,11,Medium,Wealth Creation,PhillipCapital,92,1
+U0752,13,Low,Wealth Creation,SMC Global,88,1
+U0753,35,High,Retirement,Hensex Securities,91,1
+U0754,43,High,Retirement,Elite Wealth,94,1
+U0755,34,Low,Capital Growth,Upstox,77,1
+U0756,22,Low,Capital Growth,Indiabulls Ventures,98,1
+U0757,41,High,Retirement,Centrum Broking,84,1
+U0758,24,Low,Passive Income,SMC Comtrade,97,1
+U0759,5,Medium,Wealth Creation,SAS Online,98,1
+U0760,47,High,Retirement,Ventura Securities,78,1
+U0761,12,High,Capital Growth,Kotak Securities,78,1
+U0762,13,Medium,Capital Growth,Sharekhan,80,1
+U0763,25,Low,Retirement,Anand Rathi,95,1
+U0764,7,Medium,Retirement,SKI Capital,81,1
+U0765,35,Low,Retirement,Hensex Securities,83,1
+U0766,34,Low,Passive Income,Upstox,78,1
+U0767,37,Low,Capital Growth,SMC Comtrade,76,1
+U0768,20,Medium,Passive Income,Prabhudas Lilladher,94,1
+U0769,12,Medium,Retirement,Paterson Securities,83,1
+U0770,5,Medium,Wealth Creation,Trustline,83,1
+U0771,17,Medium,Passive Income,Karvy Online,87,1
+U0772,46,High,Retirement,Bajaj Broking,85,1
+U0773,17,Medium,Retirement,Spark Capital,99,1
+U0774,8,Low,Passive Income,Keynote Capitals,78,1
+U0775,6,High,Capital Growth,Groww,83,1
+U0776,40,High,Wealth Creation,Dynamic Equities,93,1
+U0777,16,Low,Retirement,KIFS Trade,81,1
+U0778,4,Low,Capital Growth,Almondz Global,90,1
+U0779,26,Medium,Retirement,RR Equity,93,1
+U0780,36,High,Wealth Creation,Mirae Asset Securities,89,1
+U0781,11,Low,Retirement,Zerodha,96,1
+U0782,41,Low,Retirement,Unicon Securities,94,1
+U0783,42,Medium,Capital Growth,Nirmal Bang,85,1
+U0784,43,Low,Retirement,Almondz Global,76,1
+U0785,27,High,Capital Growth,5paisa,84,1
+U0786,30,Low,Passive Income,Astha Trade,76,1
+U0787,14,Low,Passive Income,Bonanza Portfolio,98,1
+U0788,14,Medium,Passive Income,SKI Capital,85,1
+U0789,7,Low,Wealth Creation,Way2Wealth,97,1
+U0790,38,Low,Retirement,PNB Gilts Broking,75,1
+U0791,44,Medium,Wealth Creation,Client Associates,88,1
+U0792,39,Medium,Capital Growth,Sushil Finance,99,1
+U0793,3,High,Capital Growth,AUM Capital,94,1
+U0794,49,High,Passive Income,Systematix Shares,94,1
+U0795,48,High,Capital Growth,5paisa,75,1
+U0796,19,Low,Capital Growth,Dhan,76,1
+U0797,4,High,Wealth Creation,SSJ Finance,96,1
+U0798,32,Low,Wealth Creation,RKSV Securities,87,1
+U0799,3,Medium,Capital Growth,Aditya Birla Money,80,1
+U0800,48,High,Retirement,PNB Gilts Broking,97,1
+U0801,48,Medium,Retirement,Axis Direct,99,1
+U0802,23,High,Retirement,Angel One,92,1
+U0803,42,High,Wealth Creation,Kotak Securities,97,1
+U0804,21,Low,Passive Income,KIFS Trade,78,1
+U0805,37,High,Retirement,Master Trust,87,1
+U0806,44,High,Passive Income,IL&FS Securities,86,1
+U0807,46,Medium,Wealth Creation,Upstox,93,1
+U0808,15,Medium,Wealth Creation,Wisdom Capital,97,1
+U0809,25,High,Capital Growth,Mehta Equities,85,1
+U0810,25,High,Retirement,VNS Finance,77,1
+U0811,5,Medium,Capital Growth,Profitmart,91,1
+U0812,50,Low,Wealth Creation,Spark Capital,95,1
+U0813,26,Medium,Capital Growth,m.Stock,95,1
+U0814,7,High,Retirement,LKP Securities,96,1
+U0815,42,Low,Passive Income,Prabhudas Lilladher,94,1
+U0816,5,High,Passive Income,ProStocks,86,1
+U0817,43,Low,Wealth Creation,Tradejini,81,1
+U0818,37,High,Capital Growth,Hensex Securities,83,1
+U0819,48,High,Retirement,Angel One,90,1
+U0820,44,Medium,Passive Income,BP Equities,91,1
+U0821,31,Low,Retirement,Keynote Capitals,84,1
+U0822,20,High,Passive Income,TradeSmart,99,1
+U0823,41,Low,Wealth Creation,Networth Stock,90,1
+U0824,44,Low,Wealth Creation,IIFL Securities,75,1
+U0825,43,Low,Capital Growth,Nirmal Bang,92,1
+U0826,14,High,Passive Income,Inventure Growth,93,1
+U0827,9,Low,Passive Income,OJAS Capital,98,1
+U0828,50,High,Passive Income,Geojit Financial,79,1
+U0829,50,Low,Wealth Creation,Almondz Global,98,1
+U0830,9,Medium,Capital Growth,Prabhudas Lilladher,86,1
+U0831,6,Low,Passive Income,Jainam Broking,90,1
+U0832,29,High,Passive Income,Anand Rathi,84,1
+U0833,42,Low,Capital Growth,Choice Broking,91,1
+U0834,4,Medium,Capital Growth,Zebu,87,1
+U0835,29,Low,Capital Growth,Jainam Broking,95,1
+U0836,35,Low,Wealth Creation,Client Associates,91,1
+U0837,26,Low,Capital Growth,Karvy Online,84,1
+U0838,23,High,Retirement,Inventure Growth,83,1
+U0839,42,Medium,Retirement,India Infoline,91,1
+U0840,11,Medium,Capital Growth,Indiabulls Ventures,90,1
+U0841,27,High,Capital Growth,Choice Broking,97,1
+U0842,41,High,Wealth Creation,Hem Securities,93,1
+U0843,23,Medium,Wealth Creation,Angel One,80,1
+U0844,35,Low,Retirement,Oracle Broking,76,1
+U0845,24,Medium,Capital Growth,JRG Securities,89,1
+U0846,6,Medium,Capital Growth,SMC Global,99,1
+U0847,40,Medium,Retirement,Motilal Oswal,77,1
+U0848,9,Medium,Wealth Creation,Anand Rathi,85,1
+U0849,30,Low,Retirement,Emkay Global,76,1
+U0850,17,Low,Passive Income,Bajaj Broking,91,1
+U0851,24,High,Retirement,India Infoline,97,1
+U0852,12,Low,Wealth Creation,Systematix Shares,80,1
+U0853,37,Low,Capital Growth,Networth Stock,83,1
+U0854,39,High,Capital Growth,Marwadi Shares,84,1
+U0855,23,Medium,Wealth Creation,Oracle Broking,81,1
+U0856,15,Medium,Passive Income,AUM Capital,78,1
+U0857,48,Low,Retirement,PhillipCapital,75,1
+U0858,33,High,Capital Growth,Mirae Asset Securities,81,1
+U0859,29,Medium,Passive Income,Paytm Money,86,1
+U0860,7,Medium,Passive Income,Khambatta Securities,98,1
+U0861,22,Medium,Wealth Creation,InCred Money,87,1
+U0862,6,Low,Retirement,Karvy Online,93,1
+U0863,10,High,Wealth Creation,Elite Wealth,97,1
+U0864,26,High,Retirement,Bajaj Broking,91,1
+U0865,20,Low,Capital Growth,Mangal Keshav,85,1
+U0866,9,High,Retirement,RKSV Securities,95,1
+U0867,14,Low,Passive Income,Canara Robeco Securities,91,1
+U0868,49,High,Retirement,Systematix Shares,96,1
+U0869,23,Medium,Capital Growth,JRG Securities,95,1
+U0870,49,High,Retirement,Almondz Global,93,1
+U0871,8,Medium,Passive Income,Mangal Keshav,87,1
+U0872,37,Low,Capital Growth,Mirae Asset Securities,83,1
+U0873,3,High,Passive Income,5paisa,90,1
+U0874,39,High,Capital Growth,PhillipCapital,83,1
+U0875,25,High,Wealth Creation,Bonanza Portfolio,89,1
+U0876,24,High,Passive Income,Dhan,75,1
+U0877,50,High,Wealth Creation,KIFS Trade,94,1
+U0878,19,Low,Passive Income,Canara Robeco Securities,76,1
+U0879,40,Low,Passive Income,Nuvama Wealth,79,1
+U0880,43,Low,Retirement,Dhan,97,1
+U0881,12,Low,Passive Income,Hensex Securities,95,1
+U0882,31,Low,Capital Growth,Sushil Finance,80,1
+U0883,3,Low,Capital Growth,Globe Capital,75,1
+U0884,4,Medium,Wealth Creation,Bajaj Broking,91,1
+U0885,29,Low,Capital Growth,Achiievers Finance,83,1
+U0886,36,Medium,Passive Income,Zerodha,79,1
+U0887,11,Medium,Capital Growth,GCL Securities,86,1
+U0888,34,Medium,Capital Growth,Way2Wealth,78,1
+U0889,19,Medium,Passive Income,Finvasia,92,1
+U0890,15,Medium,Wealth Creation,ICICI Direct,81,1
+U0891,41,Medium,Capital Growth,Monarch Networth,89,1
+U0892,19,Low,Capital Growth,Nuvama Wealth,77,1
+U0893,38,High,Passive Income,JRG Securities,83,1
+U0894,22,Medium,Wealth Creation,SBI Securities,91,1
+U0895,33,Low,Retirement,Mehta Equities,89,1
+U0896,17,Low,Passive Income,Achiievers Finance,99,1
+U0897,35,High,Passive Income,Zebu,97,1
+U0898,5,Low,Passive Income,Ventura Securities,87,1
+U0899,42,Low,Passive Income,Oracle Broking,98,1
+U0900,22,High,Capital Growth,BP Equities,91,1
+U0901,8,Medium,Capital Growth,Achiievers Finance,78,1
+U0902,17,Low,Capital Growth,ICICI Direct,78,1
+U0903,7,High,Wealth Creation,SKI Capital,99,1
+U0904,50,High,Wealth Creation,Globe Capital,94,1
+U0905,36,Medium,Retirement,Aditya Birla Money,86,1
+U0906,19,Low,Passive Income,Paytm Money,87,1
+U0907,38,High,Passive Income,Wisdom Capital,75,1
+U0908,44,High,Retirement,Unicon Securities,79,1
+U0909,28,High,Passive Income,Alice Blue,96,1
+U0910,38,High,Passive Income,Canara Robeco Securities,93,1
+U0911,38,High,Capital Growth,Zebu,95,1
+U0912,49,Medium,Passive Income,BP Equities,85,1
+U0913,14,High,Retirement,Networth Stock,96,1
+U0914,37,High,Wealth Creation,Mosl Wealth,78,1
+U0915,47,Low,Retirement,RR Equity,98,1
+U0916,45,Low,Wealth Creation,Mosl Wealth,94,1
+U0917,20,Low,Wealth Creation,LKP Securities,95,1
+U0918,32,Medium,Capital Growth,TradeSmart,84,1
+U0919,4,Low,Capital Growth,Angel One,85,1
+U0920,22,High,Wealth Creation,TradeSmart,96,1
+U0921,3,Medium,Wealth Creation,Profitmart,98,1
+U0922,28,Medium,Retirement,Alice Blue,81,1
+U0923,41,High,Wealth Creation,SSJ Finance,82,1
+U0924,7,Low,Retirement,Zerodha,86,1
+U0925,14,High,Retirement,Paterson Securities,83,1
+U0926,25,Low,Capital Growth,Anand Rathi,77,1
+U0927,49,High,Retirement,Client Associates,83,1
+U0928,16,Medium,Capital Growth,SKI Capital,99,1
+U0929,32,Medium,Capital Growth,SAS Online,97,1
+U0930,27,Medium,Wealth Creation,Globe Capital,79,1
+U0931,3,Medium,Wealth Creation,Bonanza Portfolio,96,1
+U0932,14,Medium,Wealth Creation,Hem Securities,84,1
+U0933,23,Low,Passive Income,Client Associates,88,1
+U0934,17,Medium,Retirement,Networth Stock,76,1
+U0935,17,High,Capital Growth,Dhan,91,1
+U0936,48,High,Wealth Creation,SSJ Finance,98,1
+U0937,28,Low,Retirement,Groww,90,1
+U0938,23,Low,Passive Income,CapitalVia,83,1
+U0939,30,Low,Retirement,Elite Wealth,98,1
+U0940,7,Medium,Retirement,Samco Securities,75,1
+U0941,28,Medium,Retirement,Paytm Money,89,1
+U0942,13,High,Capital Growth,Choice Broking,93,1
+U0943,39,Medium,Passive Income,ICICI Direct,97,1
+U0944,50,High,Capital Growth,JM Financial,78,1
+U0945,5,High,Capital Growth,Arihant Capital,96,1
+U0946,35,Medium,Wealth Creation,RMoney,87,1
+U0947,43,Medium,Passive Income,SSJ Finance,82,1
+U0948,43,Low,Retirement,Dynamic Equities,81,1
+U0949,43,Low,Capital Growth,Arihant Capital,87,1
+U0950,29,Medium,Retirement,Wisdom Capital,86,1
+U0951,32,Low,Capital Growth,IIFL Securities,92,1
+U0952,44,Low,Retirement,Mosl Wealth,88,1
+U0953,16,Medium,Passive Income,SSJ Finance,80,1
+U0954,18,High,Wealth Creation,PNB Gilts Broking,84,1
+U0955,5,Medium,Retirement,Oracle Broking,94,1
+U0956,24,High,Wealth Creation,Edelweiss Broking,95,1
+U0957,42,Medium,Retirement,Groww,80,1
+U0958,35,Low,Retirement,Nuvama Wealth,91,1
+U0959,20,High,Wealth Creation,Khambatta Securities,85,1
+U0960,14,Low,Wealth Creation,Arihant Capital,97,1
+U0961,13,Medium,Capital Growth,Ventura Securities,75,1
+U0962,47,Medium,Passive Income,Khambatta Securities,96,1
+U0963,25,Medium,Wealth Creation,Trustline,85,1
+U0964,33,Low,Wealth Creation,Networth Stock,91,1
+U0965,8,Medium,Passive Income,LKP Securities,80,1
+U0966,10,High,Retirement,RR Equity,96,1
+U0967,24,Medium,Capital Growth,PhillipCapital,76,1
+U0968,33,Low,Wealth Creation,Networth Stock,89,1
+U0969,3,Low,Wealth Creation,Marwadi Shares,76,1
+U0970,26,Medium,Passive Income,m.Stock,90,1
+U0971,28,Medium,Passive Income,Paytm Money,90,1
+U0972,42,Low,Passive Income,Dhan,92,1
+U0973,8,Medium,Retirement,SSJ Finance,88,1
+U0974,36,Low,Retirement,InCred Money,93,1
+U0975,3,High,Retirement,Systematix Shares,92,1
+U0976,31,High,Retirement,Profitmart,83,1
+U0977,5,Medium,Passive Income,Globe Capital,86,1
+U0978,14,Medium,Retirement,Mosl Wealth,98,1
+U0979,27,Medium,Retirement,Zerodha,88,1
+U0980,14,High,Retirement,Monarch Networth,87,1
+U0981,38,High,Passive Income,m.Stock,85,1
+U0982,23,High,Passive Income,Hensex Securities,82,1
+U0983,13,High,Capital Growth,Spark Capital,93,1
+U0984,34,High,Passive Income,PhillipCapital,87,1
+U0985,38,Low,Capital Growth,Sushil Finance,93,1
+U0986,18,Low,Wealth Creation,VNS Finance,79,1
+U0987,13,Medium,Retirement,Unicon Securities,98,1
+U0988,46,Medium,Wealth Creation,Hensex Securities,82,1
+U0989,10,High,Retirement,Choice Broking,83,1
+U0990,44,High,Wealth Creation,Geojit Financial,75,1
+U0991,36,Low,Passive Income,Choice Broking,93,1
+U0992,49,High,Wealth Creation,Dynamic Equities,86,1
+U0993,46,Medium,Passive Income,PNB Gilts Broking,77,1
+U0994,30,Medium,Retirement,Sharekhan,99,1
+U0995,20,Medium,Passive Income,Centrum Broking,90,1
+U0996,19,Medium,Capital Growth,Indiabulls Ventures,91,1
+U0997,47,Low,Retirement,GCL Securities,93,1
+U0998,13,Medium,Retirement,Paterson Securities,79,1
+U0999,12,Medium,Capital Growth,Dhan,94,1
+U1000,5,Medium,Retirement,JM Financial,83,1
